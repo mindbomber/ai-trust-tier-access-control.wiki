@@ -10,7 +10,7 @@ A tier-based access control framework for AI — think "security clearance for L
 
 - Check out [Good First Issues](https://github.com/mindbomber/ai-trust-tier-access-control/issues?q=label%3A%22good+first+issue%22)
 - Read the [Whitepaper](https://github.com/mindbomber/ai-trust-tier-access-control/blob/main/WHITEPAPER.md)
-- Play the [Trust Tier Quiz](https://mindbomber.github.io/ai-trust-tier-access-control/quiz)
+- Play the [Trust Tier Quiz](https://mindbomber.github.io/ai-trust-tier-access-control/ai_trust_tier_quiz.html)
 
 ---
 
