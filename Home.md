@@ -42,7 +42,7 @@ Quiz Game | A gamified introduction to the idea of AI access tiers and safety
 <p>📜 <a href="https://github.com/mindbomber/ai-trust-tier-access-control/blob/main/WHITEPAPER.md">Whitepaper Overview</a></p>
 </li>
 <li>
-<p>🧠 <a href="https://mindbomber.github.io/ai-trust-tier-access-control/quiz">Play the AI Trust Tier Quiz</a></p>
+<p>🎮 <a href="https://mindbomber.github.io/ai-trust-tier-access-control/ai_trust_tier_quiz.html">Play the AI Trust Tier Quiz</a></p>
 </li>
 <li>
 <p>🛠 <a href="https://github.com/mindbomber/ai-trust-tier-access-control/blob/main/CONTRIBUTING.md">Contributing Guide</a></p>
