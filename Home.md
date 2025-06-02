@@ -142,7 +142,7 @@ This project aims to:
 ## 🚀 Quick Links
 
 * 📜 [[Whitepaper Overview](https://github.com/mindbomber/ai-trust-tier-access-control/blob/main/WHITEPAPER.md)](https://github.com/mindbomber/ai-trust-tier-access-control/blob/main/WHITEPAPER.md)
-* 🧠 [[Play the AI Trust Tier Quiz](https://mindbomber.github.io/ai-trust-tier-access-control/quiz)](https://mindbomber.github.io/ai-trust-tier-access-control/quiz)
+* 🧠 [[Play the AI Trust Tier Quiz](https://mindbomber.github.io/ai-trust-tier-access-control/ai_trust_tier_quiz.html)](https://mindbomber.github.io/ai-trust-tier-access-control/quiz)
 * 🛠 [[Contributing Guide](https://github.com/mindbomber/ai-trust-tier-access-control/blob/main/CONTRIBUTING.md)](https://github.com/mindbomber/ai-trust-tier-access-control/blob/main/CONTRIBUTING.md)
 * 📁 [[Issues & Roadmap](https://github.com/mindbomber/ai-trust-tier-access-control/issues)](https://github.com/mindbomber/ai-trust-tier-access-control/issues)
 * 📣 [[Help Wanted](https://github.com/mindbomber/ai-trust-tier-access-control/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)](https://github.com/mindbomber/ai-trust-tier-access-control/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
